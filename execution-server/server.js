@@ -6,6 +6,12 @@ const { execFile } = require("child_process");
 
 const app = express();
 
+const cors = require("cors");
+
+app.use(cors({
+  origin: "https://nk2808.github.io"
+}));
+
 app.use(cors());
 app.use(express.json());
 
